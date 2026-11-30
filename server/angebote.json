@@ -1,8 +1,8 @@
 {
- "stand": "2026-11-29T22:55:02+00:00",
+ "stand": "2026-11-30T05:23:28+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
- "anzahl": 123,
+ "anzahl": 127,
  "angebote": [
   {
    "bierId": "stiegl",
@@ -21,101 +21,6 @@
    "regionen": null,
    "gebiete": [
     "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Lagerhaus",
-   "preis": 16.8,
-   "statt": 21.5,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-11-16",
-   "bis": "2026-11-29",
-   "hinweis": "Flasche Mehrweg Kiste = 20x0,5 l, Bei dem angezeigten Preis handelt es sich um den unverbindlich emp...",
-   "regionen": null,
-   "gebiete": [
-    "amstetten"
-   ]
-  },
-  {
-   "bierId": "kaiser",
-   "marke": "Kaiser",
-   "titel": "Piccolo",
-   "verpackung": "karton24x033",
-   "liter": 7.92,
-   "haendler": "Lagerhaus",
-   "preis": 16.8,
-   "statt": 22.4,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-11-16",
-   "bis": "2026-11-29",
-   "hinweis": "Flasche Mehrweg Kiste = 24x0,33 l, Bei dem angezeigten Preis handelt es sich um den unverbindlich em...",
-   "regionen": null,
-   "gebiete": [
-    "amstetten"
-   ]
-  },
-  {
-   "bierId": "kaiser",
-   "marke": "Kaiser",
-   "titel": "Fasstyp",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Lagerhaus",
-   "preis": 15.8,
-   "statt": 19.4,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-11-16",
-   "bis": "2026-11-29",
-   "hinweis": "Flasche Mehrweg Kiste = 20x0,5 l, Bei dem angezeigten Preis handelt es sich um den unverbindlich emp...",
-   "regionen": null,
-   "gebiete": [
-    "amstetten"
-   ]
-  },
-  {
-   "bierId": "wieselburger",
-   "marke": "Wieselburger",
-   "titel": "Gold",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Lagerhaus",
-   "preis": 15.8,
-   "statt": 19.9,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-11-16",
-   "bis": "2026-11-29",
-   "hinweis": "Flasche Mehrweg Kiste = 20x0,5 l, Bei dem angezeigten Preis handelt es sich um den unverbindlich emp...",
-   "regionen": null,
-   "gebiete": [
-    "amstetten"
-   ]
-  },
-  {
-   "bierId": "wieselburger",
-   "marke": "Wieselburger",
-   "titel": "Gold",
-   "verpackung": "karton24x033",
-   "liter": 7.92,
-   "haendler": "Lagerhaus",
-   "preis": 16.8,
-   "statt": 28.56,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-11-16",
-   "bis": "2026-11-29",
-   "hinweis": "Flasche Mehrweg Kiste = 24x0,33 l, Bei dem angezeigten Preis handelt es sich um den unverbindlich em...",
-   "regionen": null,
-   "gebiete": [
-    "amstetten"
    ]
   },
   {
@@ -284,13 +189,13 @@
    ]
   },
   {
-   "bierId": "zipfer_maerzen",
+   "bierId": "zipfer_urtyp",
    "marke": "Zipfer",
-   "titel": "Märzen",
+   "titel": "Urtyp",
    "verpackung": "kiste20x05",
    "liter": 10.0,
    "haendler": "Interspar",
-   "preis": 28.0,
+   "preis": 28.6,
    "statt": null,
    "kartenPreis": null,
    "karte": null,
@@ -303,13 +208,13 @@
    ]
   },
   {
-   "bierId": "zipfer_urtyp",
+   "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
-   "titel": "Urtyp",
+   "titel": "Märzen",
    "verpackung": "kiste20x05",
    "liter": 10.0,
    "haendler": "Interspar",
-   "preis": 28.6,
+   "preis": 28.0,
    "statt": null,
    "kartenPreis": null,
    "karte": null,
@@ -2181,6 +2086,44 @@
    ]
   },
   {
+   "bierId": "kaiser",
+   "marke": "Kaiser",
+   "titel": "Fasstyp",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Lagerhaus",
+   "preis": 14.9,
+   "statt": 19.4,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-11-30",
+   "bis": "2026-12-13",
+   "hinweis": "Flasche Mehrweg Kiste = 20x0.5l, Bei dem angezeigten Preis handelt es sich um den unverbindlich emp...",
+   "regionen": null,
+   "gebiete": [
+    "amstetten"
+   ]
+  },
+  {
+   "bierId": "wieselburger",
+   "marke": "Wieselburger",
+   "titel": "Gold",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Lagerhaus",
+   "preis": 14.9,
+   "statt": 19.9,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-11-30",
+   "bis": "2026-12-13",
+   "hinweis": "Flasche Mehrweg Kiste = 20x0.5l, Bei dem angezeigten Preis handelt es sich um den unverbindlich emp...",
+   "regionen": null,
+   "gebiete": [
+    "amstetten"
+   ]
+  },
+  {
    "bierId": "egger",
    "marke": "Egger",
    "titel": "Märzen",
@@ -2416,6 +2359,126 @@
    ]
   },
   {
+   "bierId": "gambrinus",
+   "marke": "Gambrinus",
+   "titel": "Bier",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Penny",
+   "preis": 0.49,
+   "statt": 0.55,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-03",
+   "bis": "2026-12-09",
+   "hinweis": "div. Sorten 0,5l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Naturradler",
+   "verpackung": "tragerl6x05",
+   "liter": 3.0,
+   "haendler": "Penny",
+   "preis": 4.2,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-03",
+   "bis": "2026-12-09",
+   "hinweis": "0,0 %2 od. Naturgold Alkoholfrei Preis exkl. Pfand pro Tray 6 x 0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Penny",
+   "preis": 13.8,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-03",
+   "bis": "2026-12-09",
+   "hinweis": "pro Kiste 20 x 0,5 l Preis exkl. Pfand",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "puntigamer",
+   "marke": "Puntigamer",
+   "titel": "Das Bierige Bier",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Penny",
+   "preis": 0.77,
+   "statt": 1.55,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-03",
+   "bis": "2026-12-09",
+   "hinweis": "0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
+   "titel": "Goldbräu",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Penny",
+   "preis": 0.89,
+   "statt": 1.59,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-03",
+   "bis": "2026-12-09",
+   "hinweis": "0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "wieselburger",
+   "marke": "Wieselburger",
+   "titel": "Gold",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Penny",
+   "preis": 0.69,
+   "statt": 1.29,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-03",
+   "bis": "2026-12-09",
+   "hinweis": "0,33 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
    "bierId": null,
    "marke": "Baumgartner",
    "titel": "Weisse",
@@ -2449,6 +2512,26 @@
    "von": "2026-12-07",
    "bis": "2026-12-12",
    "hinweis": "je 12x0,33 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "egger",
+   "marke": "Egger",
+   "titel": "Märzen",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Penny",
+   "preis": 0.54,
+   "statt": 1.09,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-07",
+   "bis": "2026-12-09",
+   "hinweis": "0,33l",
    "regionen": null,
    "gebiete": [
     "amstetten",
