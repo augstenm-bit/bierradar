@@ -1,5 +1,6 @@
 import 'dart:ui' as ui;
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:share_plus/share_plus.dart';
@@ -1165,7 +1166,9 @@ class _EinstellungenSeite extends StatelessWidget {
             leading: Icon(Icons.notifications_active),
             title: Text('Benachrichtigungen'),
             subtitle: Text(
-              Theme.of(context).platform == TargetPlatform.android
+              kIsWeb
+                  ? 'In der Web-App gibt es keine Push-Meldungen. Öffne BierRadar, um die neuesten Angebote zu sehen.'
+                  : Theme.of(context).platform == TargetPlatform.android
                   ? 'Aktiv: Du bekommst eine Meldung spätestens ca. 1 Stunde nach einem neuen Flugblatt, '
                         'wenn dein Bier unter deinem Wunschpreis ist.'
                   : 'In der iPhone-Beta gibt es noch keine Push-Meldungen. Öffne die App, um die neuesten Angebote zu sehen.',

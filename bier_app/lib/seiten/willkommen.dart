@@ -2,6 +2,7 @@
 
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 
 import '../beta.dart';
@@ -220,7 +221,7 @@ class _WillkommenState extends State<Willkommen> with TickerProviderStateMixin {
                                         : 'Gratis-Test: $betaTage Tage, also bis ${_datum(bis)}. '
                                               'Danach schickt dir Michael die neue Version.',
                                   ),
-                                  if (Theme.of(context).platform == TargetPlatform.android)
+                                  if (!kIsWeb && Theme.of(context).platform == TargetPlatform.android)
                                     const _Regel(
                                       Icons.notifications_active_outlined,
                                       'Gleich kommt die Frage nach Benachrichtigungen – bitte „Zulassen“! '

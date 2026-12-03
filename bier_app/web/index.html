@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <!-- Wird beim Bauen durch --base-href ersetzt (z. B. /bierradar/ auf GitHub Pages). -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="BierRadar findet Bier-Aktionen aus den Flugblättern in deiner Nähe.">
+  <meta name="theme-color" content="#0A0E17">
+
+  <!-- iPhone: als App vom Startbildschirm, dunkle Statusleiste -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="BierRadar">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>BierRadar</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    /* Dunkelblau schon vor dem Laden – kein weißes Aufblitzen */
+    html, body { margin: 0; height: 100%; background: #0A0E17; }
+  </style>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

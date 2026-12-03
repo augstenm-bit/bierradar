@@ -85,6 +85,12 @@ void main() {
       const g = 1024.0;
       await _speichern('assets/logo/bierradar_icon.png', g, (c) => _logo(c, g, bier, mitHintergrund: true, rand: g * 0.03));
       await _speichern('assets/logo/bierradar_vordergrund.png', g, (c) => _logo(c, g, bier, mitHintergrund: false, rand: g * 0.17));
+      // Web-App (PWA): mit Hintergrund und Rand, damit runde/abgerundete Masken nichts abschneiden
+      await _speichern(
+        'assets/logo/bierradar_maskable.png',
+        g,
+        (c) => _logo(c, g, bier, mitHintergrund: true, rand: g * 0.12),
+      );
     });
     expect(File('assets/logo/bierradar_icon.png').existsSync(), isTrue);
   });

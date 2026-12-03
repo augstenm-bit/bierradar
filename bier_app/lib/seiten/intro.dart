@@ -4,6 +4,7 @@
 import 'dart:math' as math;
 import 'dart:ui' as ui;
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 
 import '../radar.dart';
@@ -123,6 +124,12 @@ class _IntroState extends State<Intro> with TickerProviderStateMixin {
                       ),
                     ),
                   ),
+                  // Web: Emoji-Schrift unsichtbar vorladen, sonst werden Knöpfe wie „📍 Aktuell“ zu schmal vermessen
+                  if (kIsWeb)
+                    const Opacity(
+                      opacity: 0,
+                      child: Text('📍📌💡🍺🍻🎯🏆👑📡⭐🏠'),
+                    ),
                   // Glas-Radar in der Mitte des Biers
                   Positioned(
                     left: (groesse.width - radarD) / 2,
