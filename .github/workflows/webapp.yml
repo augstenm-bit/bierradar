@@ -1,0 +1,55 @@
+# BierRadar Web-App (PWA): bei jeder App-Änderung neu bauen und auf GitHub Pages veröffentlichen.
+# Adresse: https://augstenm-bit.github.io/bierradar/
+# Die Angebote holt die Web-App selbst live – der stündliche Abruf löst hier keinen Neubau aus.
+name: Web-App veröffentlichen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "bier_app/lib/**"
+      - "bier_app/web/**"
+      - "bier_app/assets/**"
+      - "bier_app/pubspec.yaml"
+      - "bier_app/pubspec.lock"
+      - ".github/workflows/webapp.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: webapp
+  cancel-in-progress: true
+
+jobs:
+  bauen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.47.9"
+          channel: stable
+          cache: true
+      - name: Web-App bauen
+        working-directory: bier_app
+        run: |
+          flutter pub get
+          flutter build web --release --base-href /bierradar/ --no-wasm-dry-run
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: bier_app/build/web
+
+  veroeffentlichen:
+    needs: bauen
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v4
