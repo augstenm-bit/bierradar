@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-07T05:26:53+00:00",
+ "stand": "2026-12-07T07:44:07+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
- "anzahl": 106,
+ "anzahl": 110,
  "angebote": [
   {
    "bierId": "stiegl",
@@ -167,26 +167,6 @@
    "bierId": "stiegl",
    "marke": "Stiegl",
    "titel": "Goldbräu",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Metro",
-   "preis": 0.79,
-   "statt": 1.22,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-11-26",
-   "bis": "2026-12-09",
-   "hinweis": "Hell, Radler Zitrone, Radler Grapefruit od. 0,0% 20-Fl-Kiste od. 6-Fl-Träger 0,5-l-MW-Fl. Bei den ab...",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "stiegl",
-   "marke": "Stiegl",
-   "titel": "Goldbräu",
    "verpackung": "flasche033",
    "liter": 0.33,
    "haendler": "Metro",
@@ -197,6 +177,26 @@
    "von": "2026-11-26",
    "bis": "2026-12-09",
    "hinweis": "Hell, Radler Grapefruit, Radler Zitrone od. 0,0% 24-Fl-Tray od.12-Fl-Tray 0,33-l-EW-Fl. Bei den abge...",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
+   "titel": "Goldbräu",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Metro",
+   "preis": 0.79,
+   "statt": 1.22,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-11-26",
+   "bis": "2026-12-09",
+   "hinweis": "Hell, Radler Zitrone, Radler Grapefruit od. 0,0% 20-Fl-Kiste od. 6-Fl-Träger 0,5-l-MW-Fl. Bei den ab...",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -912,6 +912,25 @@
    ]
   },
   {
+   "bierId": "zipfer_maerzen",
+   "marke": "Zipfer",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Interspar",
+   "preis": 28.0,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-03",
+   "bis": "2026-12-16",
+   "hinweis": "20 x 0.5-Liter-Mehrweg-Flasche",
+   "regionen": null,
+   "gebiete": [
+    "steyr"
+   ]
+  },
+  {
    "bierId": "zipfer_urtyp",
    "marke": "Zipfer",
    "titel": "Urtyp",
@@ -950,19 +969,19 @@
    ]
   },
   {
-   "bierId": "zipfer_maerzen",
-   "marke": "Zipfer",
+   "bierId": "goesser",
+   "marke": "Gösser",
    "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Interspar",
-   "preis": 28.0,
-   "statt": null,
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Maximarkt",
+   "preis": 0.64,
+   "statt": 1.29,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-03",
-   "bis": "2026-12-16",
-   "hinweis": "20 x 0.5-Liter-Mehrweg-Flasche",
+   "bis": "2026-12-09",
+   "hinweis": "Naturradler Zitrone, Naturradler Zitrone 0,0 % alkoholfrei, Naturgold alkoholfrei, Extra frisch oder...",
    "regionen": null,
    "gebiete": [
     "steyr"
@@ -1001,25 +1020,6 @@
    "von": "2026-12-03",
    "bis": "2026-12-09",
    "hinweis": "0,5 Liter Dose",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Maximarkt",
-   "preis": 0.64,
-   "statt": 1.29,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-03",
-   "bis": "2026-12-09",
-   "hinweis": "Naturradler Zitrone, Naturradler Zitrone 0,0 % alkoholfrei, Naturgold alkoholfrei, Extra frisch oder...",
    "regionen": null,
    "gebiete": [
     "steyr"
@@ -1143,26 +1143,6 @@
   {
    "bierId": "goesser",
    "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Penny",
-   "preis": 13.8,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-03",
-   "bis": "2026-12-09",
-   "hinweis": "pro Kiste 20 x 0,5 l Preis exkl. Pfand",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
    "titel": "Naturradler",
    "verpackung": "tragerl6x05",
    "liter": 3.0,
@@ -1174,6 +1154,26 @@
    "von": "2026-12-03",
    "bis": "2026-12-09",
    "hinweis": "0,0 %2 od. Naturgold Alkoholfrei Preis exkl. Pfand pro Tray 6 x 0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Penny",
+   "preis": 13.8,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-03",
+   "bis": "2026-12-09",
+   "hinweis": "pro Kiste 20 x 0,5 l Preis exkl. Pfand",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -1264,26 +1264,6 @@
    "bierId": "goesser",
    "marke": "Gösser",
    "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Spar",
-   "preis": 29.8,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-03",
-   "bis": "2026-12-16",
-   "hinweis": "20 x 0,5 Liter",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
    "verpackung": "flasche05",
    "liter": 0.5,
    "haendler": "Spar",
@@ -1294,6 +1274,26 @@
    "von": "2026-12-03",
    "bis": "2026-12-16",
    "hinweis": "0,5 Liter",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Spar",
+   "preis": 29.8,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-03",
+   "bis": "2026-12-16",
+   "hinweis": "20 x 0,5 Liter",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -1503,17 +1503,17 @@
   {
    "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
-   "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
+   "titel": "Drei",
+   "verpackung": "tragerl6x05",
+   "liter": 3.0,
    "haendler": "Spar",
-   "preis": 28.0,
+   "preis": 8.94,
    "statt": null,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-03",
    "bis": "2026-12-16",
-   "hinweis": "20 x 0,5 Liter",
+   "hinweis": "0,5 Liter 6er-Träger",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -1543,17 +1543,17 @@
   {
    "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
-   "titel": "Drei",
-   "verpackung": "tragerl6x05",
-   "liter": 3.0,
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
    "haendler": "Spar",
-   "preis": 8.94,
+   "preis": 28.0,
    "statt": null,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-03",
    "bis": "2026-12-16",
-   "hinweis": "0,5 Liter 6er-Träger",
+   "hinweis": "20 x 0,5 Liter",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -1641,6 +1641,25 @@
   {
    "bierId": "goesser",
    "marke": "Gösser",
+   "titel": "Bock",
+   "verpackung": "tragerl6x05",
+   "liter": 3.0,
+   "haendler": "Spar Gourmet",
+   "preis": 9.3,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-03",
+   "bis": "2026-12-16",
+   "hinweis": "6 x 0,5-lt.-Flasche",
+   "regionen": null,
+   "gebiete": [
+    "amstetten"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
    "titel": "Märzen",
    "verpackung": "tragerl6x05",
    "liter": 3.0,
@@ -1658,13 +1677,13 @@
    ]
   },
   {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Bock",
+   "bierId": "wieselburger",
+   "marke": "Wieselburger",
+   "titel": "Gold",
    "verpackung": "tragerl6x05",
    "liter": 3.0,
    "haendler": "Spar Gourmet",
-   "preis": 9.3,
+   "preis": 8.04,
    "statt": null,
    "kartenPreis": null,
    "karte": null,
@@ -1690,25 +1709,6 @@
    "von": "2026-12-03",
    "bis": "2026-12-16",
    "hinweis": "0,5-lt.-Dose",
-   "regionen": null,
-   "gebiete": [
-    "amstetten"
-   ]
-  },
-  {
-   "bierId": "wieselburger",
-   "marke": "Wieselburger",
-   "titel": "Gold",
-   "verpackung": "tragerl6x05",
-   "liter": 3.0,
-   "haendler": "Spar Gourmet",
-   "preis": 8.04,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-03",
-   "bis": "2026-12-16",
-   "hinweis": "6 x 0,5-lt.-Flasche",
    "regionen": null,
    "gebiete": [
     "amstetten"
@@ -2086,6 +2086,86 @@
    "von": "2026-12-11",
    "bis": "2026-12-12",
    "hinweis": "od. Naturradler 0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": null,
+   "marke": "Baumgartner",
+   "titel": "Alkoholfrei",
+   "verpackung": "tragerl6x05",
+   "liter": 2.99,
+   "haendler": "Norma",
+   "preis": 4.79,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "hinweis": "je 6x0,5 l, exkl. Pfand",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": null,
+   "marke": "Guinness",
+   "titel": "Extra Stout",
+   "verpackung": "sonstige",
+   "liter": 1.32,
+   "haendler": "Norma",
+   "preis": 3.99,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "hinweis": "je 4x0,33 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "schwechater",
+   "marke": "Schwechater",
+   "titel": "Bier",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Norma",
+   "preis": 0.62,
+   "statt": 1.25,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-14",
+   "bis": "2026-12-20",
+   "hinweis": "je 0,5 l, exkl. Pfand",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": null,
+   "marke": "Wurmhöringer",
+   "titel": "Premium Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 9.99,
+   "haendler": "Norma",
+   "preis": 8.99,
+   "statt": 12.2,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-14",
+   "bis": "2026-12-20",
+   "hinweis": "je 20x0,5 l, exkl. Pfand",
    "regionen": null,
    "gebiete": [
     "amstetten",
