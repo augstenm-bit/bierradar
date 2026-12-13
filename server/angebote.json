@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-13T11:27:03+00:00",
+ "stand": "2026-12-13T13:27:09+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
- "anzahl": 127,
+ "anzahl": 130,
  "angebote": [
   {
    "bierId": "stiegl",
@@ -1947,25 +1947,6 @@
    "bierId": "schwechater",
    "marke": "Schwechater",
    "titel": "Bier",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Maximarkt",
-   "preis": 12.8,
-   "statt": 19.4,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-10",
-   "bis": "2026-12-16",
-   "hinweis": "20 x 0,5 Liter MEHRWEG-Flasche, max. 4 Kisten",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "schwechater",
-   "marke": "Schwechater",
-   "titel": "Bier",
    "verpackung": "flasche05",
    "liter": 0.5,
    "haendler": "Maximarkt",
@@ -1976,6 +1957,25 @@
    "von": "2026-12-10",
    "bis": "2026-12-16",
    "hinweis": "0,5 Liter, max. 4 Trays",
+   "regionen": null,
+   "gebiete": [
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "schwechater",
+   "marke": "Schwechater",
+   "titel": "Bier",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Maximarkt",
+   "preis": 12.8,
+   "statt": 19.4,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-10",
+   "bis": "2026-12-16",
+   "hinweis": "20 x 0,5 Liter MEHRWEG-Flasche, max. 4 Kisten",
    "regionen": null,
    "gebiete": [
     "steyr"
@@ -2505,6 +2505,44 @@
    ]
   },
   {
+   "bierId": "heineken",
+   "marke": "Heineken",
+   "titel": "Bier",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Transgourmet",
+   "preis": 0.99,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-20",
+   "bis": "2027-01-03",
+   "hinweis": "HINWEIS: NUR FÜR GROSSHÄNDLER versch. Sorten 1 Krt., 0,33l",
+   "regionen": null,
+   "gebiete": [
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
+   "titel": "Bier & Radler",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Transgourmet",
+   "preis": 0.84,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-20",
+   "bis": "2027-01-03",
+   "hinweis": "HINWEIS: NUR FÜR GROSSHÄNDLER versch. Sorten 1 Krt. = 12 Fl., 0,33 l",
+   "regionen": null,
+   "gebiete": [
+    "steyr"
+   ]
+  },
+  {
    "bierId": "goesser",
    "marke": "Gösser",
    "titel": "Märzen",
@@ -2521,6 +2559,25 @@
    "regionen": null,
    "gebiete": [
     "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": null,
+   "marke": "Hopfenseer",
+   "titel": "Hell",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Norma",
+   "preis": 10.8,
+   "statt": 13.8,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-21",
+   "bis": "2026-12-24",
+   "hinweis": "je 20x0,5 l, zzgl. 3,10 Pfand, Einzelflasche: –,54, exkl. Pfand",
+   "regionen": null,
+   "gebiete": [
     "steyr"
    ]
   }
