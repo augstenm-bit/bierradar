@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-13T22:12:47+00:00",
+ "stand": "2026-12-14T05:57:05+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
- "anzahl": 132,
+ "anzahl": 134,
  "angebote": [
   {
    "bierId": "stiegl",
@@ -21,44 +21,6 @@
    "regionen": null,
    "gebiete": [
     "steyr"
-   ]
-  },
-  {
-   "bierId": "kaiser",
-   "marke": "Kaiser",
-   "titel": "Fasstyp",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Lagerhaus",
-   "preis": 14.9,
-   "statt": 19.4,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-11-30",
-   "bis": "2026-12-13",
-   "hinweis": "Flasche Mehrweg Kiste = 20x0.5l, Bei dem angezeigten Preis handelt es sich um den unverbindlich emp...",
-   "regionen": null,
-   "gebiete": [
-    "amstetten"
-   ]
-  },
-  {
-   "bierId": "wieselburger",
-   "marke": "Wieselburger",
-   "titel": "Gold",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Lagerhaus",
-   "preis": 14.9,
-   "statt": 19.9,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-11-30",
-   "bis": "2026-12-13",
-   "hinweis": "Flasche Mehrweg Kiste = 20x0.5l, Bei dem angezeigten Preis handelt es sich um den unverbindlich emp...",
-   "regionen": null,
-   "gebiete": [
-    "amstetten"
    ]
   },
   {
@@ -2498,6 +2460,86 @@
    "von": "2026-12-17",
    "bis": "2026-12-19",
    "hinweis": "oder Hell 0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Penny",
+   "preis": 13.8,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "hinweis": "pro Kiste 20 x 0,5 l Preis exkl. Pfand",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "schwechater",
+   "marke": "Schwechater",
+   "titel": "Bier",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Penny",
+   "preis": 0.49,
+   "statt": 1.38,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-23",
+   "hinweis": "0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
+   "titel": "Goldbräu",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Penny",
+   "preis": 0.99,
+   "statt": 1.29,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-23",
+   "hinweis": "0,33 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "zipfer_maerzen",
+   "marke": "Zipfer",
+   "titel": "Märzen",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Penny",
+   "preis": 0.62,
+   "statt": 1.25,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-18",
+   "bis": "2026-12-19",
+   "hinweis": "0,33 l",
    "regionen": null,
    "gebiete": [
     "amstetten",
