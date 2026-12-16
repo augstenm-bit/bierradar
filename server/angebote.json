@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T14:01:55+00:00",
+ "stand": "2026-12-16T14:57:00+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
  "anzahl": 214,
@@ -204,6 +204,25 @@
   {
    "bierId": "wieselburger",
    "marke": "Wieselburger",
+   "titel": "Gold",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Interspar",
+   "preis": 26.8,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-03",
+   "bis": "2026-12-16",
+   "hinweis": "20 x 0,5-Liter-Mehrweg-Flasche",
+   "regionen": null,
+   "gebiete": [
+    "amstetten"
+   ]
+  },
+  {
+   "bierId": "wieselburger",
+   "marke": "Wieselburger",
    "titel": "Stammbräu",
    "verpackung": "sonstige",
    "liter": 2.0,
@@ -253,25 +272,6 @@
    "von": "2026-12-03",
    "bis": "2026-12-16",
    "hinweis": "24 x 0,5-Liter-Dose",
-   "regionen": null,
-   "gebiete": [
-    "amstetten"
-   ]
-  },
-  {
-   "bierId": "wieselburger",
-   "marke": "Wieselburger",
-   "titel": "Gold",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Interspar",
-   "preis": 26.8,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-03",
-   "bis": "2026-12-16",
-   "hinweis": "20 x 0,5-Liter-Mehrweg-Flasche",
    "regionen": null,
    "gebiete": [
     "amstetten"
@@ -1909,25 +1909,6 @@
    "bierId": "schwechater",
    "marke": "Schwechater",
    "titel": "Bier",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Maximarkt",
-   "preis": 12.8,
-   "statt": 19.4,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-10",
-   "bis": "2026-12-16",
-   "hinweis": "20 x 0,5 Liter MEHRWEG-Flasche, max. 4 Kisten",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "schwechater",
-   "marke": "Schwechater",
-   "titel": "Bier",
    "verpackung": "flasche05",
    "liter": 0.5,
    "haendler": "Maximarkt",
@@ -1938,6 +1919,25 @@
    "von": "2026-12-10",
    "bis": "2026-12-16",
    "hinweis": "0,5 Liter, max. 4 Trays",
+   "regionen": null,
+   "gebiete": [
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "schwechater",
+   "marke": "Schwechater",
+   "titel": "Bier",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Maximarkt",
+   "preis": 12.8,
+   "statt": 19.4,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-10",
+   "bis": "2026-12-16",
+   "hinweis": "20 x 0,5 Liter MEHRWEG-Flasche, max. 4 Kisten",
    "regionen": null,
    "gebiete": [
     "steyr"
@@ -2124,6 +2124,26 @@
   {
    "bierId": "stiegl",
    "marke": "Stiegl",
+   "titel": "Goldbräu",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Metro",
+   "preis": 0.79,
+   "statt": 1.39,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-10",
+   "bis": "2027-01-05",
+   "hinweis": "Hell od. Radler Grapefruit 24-Ds-Tray od. 6-Ds-Träger 0,5-l-Ds. Bei den abgebildeten Preisen handelt...",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
    "titel": "Bio Hausbier Ginder",
    "verpackung": "sonstige",
    "liter": 0.75,
@@ -2155,26 +2175,6 @@
    "von": "2026-12-10",
    "bis": "2027-01-05",
    "hinweis": "Bio Paracelsus, Pils od. Weisse Sport Alkoholfrei 18-Fl-Kiste od. 6-Fl-Träger 0,5-l-MW-Fl. Bei den a...",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "stiegl",
-   "marke": "Stiegl",
-   "titel": "Goldbräu",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Metro",
-   "preis": 0.79,
-   "statt": 1.39,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-10",
-   "bis": "2027-01-05",
-   "hinweis": "Hell od. Radler Grapefruit 24-Ds-Tray od. 6-Ds-Träger 0,5-l-Ds. Bei den abgebildeten Preisen handelt...",
    "regionen": null,
    "gebiete": [
     "amstetten",
