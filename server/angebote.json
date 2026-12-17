@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T20:45:54+00:00",
+ "stand": "2026-12-17T21:44:42+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
  "anzahl": 114,
@@ -602,6 +602,26 @@
   {
    "bierId": "goesser",
    "marke": "Gösser",
+   "titel": "Bio Stoff",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Billa",
+   "preis": 0.67,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "0,33 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
    "titel": "Märzen",
    "verpackung": "flasche05",
    "liter": 0.5,
@@ -619,46 +639,6 @@
     "Steiermark",
     "Kärnten"
    ],
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Billa",
-   "preis": 0.64,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "od. Naturradler div. Sorten 0,33 l Einweg",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Bio Stoff",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Billa",
-   "preis": 0.67,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "0,33 l",
-   "regionen": null,
    "gebiete": [
     "amstetten",
     "steyr"
@@ -698,6 +678,26 @@
    "von": "2026-12-17",
    "bis": "2026-12-24",
    "hinweis": "od. Naturradler div. Sorten 0,5 Literdiv. Sorten 0,5 Liter",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Billa",
+   "preis": 0.64,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "od. Naturradler div. Sorten 0,33 l Einweg",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -762,7 +762,7 @@
    "karte": null,
    "von": "2026-12-17",
    "bis": "2026-12-24",
-   "hinweis": "od. alkoholfrei 0,5 l",
+   "hinweis": "0,5 l",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -1746,14 +1746,14 @@
    ]
   },
   {
-   "bierId": "zipfer_urtyp",
+   "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
-   "titel": "Urtyp",
+   "titel": "Märzen",
    "verpackung": "kiste20x05",
    "liter": 10.0,
    "haendler": "Maximarkt",
-   "preis": 14.3,
-   "statt": 28.6,
+   "preis": 13.8,
+   "statt": 28.0,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-17",
@@ -1765,14 +1765,14 @@
    ]
   },
   {
-   "bierId": "zipfer_maerzen",
+   "bierId": "zipfer_urtyp",
    "marke": "Zipfer",
-   "titel": "Märzen",
+   "titel": "Urtyp",
    "verpackung": "kiste20x05",
    "liter": 10.0,
    "haendler": "Maximarkt",
-   "preis": 13.8,
-   "statt": 28.0,
+   "preis": 14.3,
+   "statt": 28.6,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-17",
