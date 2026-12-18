@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T21:42:18+00:00",
+ "stand": "2026-12-18T22:41:37+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
  "anzahl": 111,
@@ -587,26 +587,6 @@
   {
    "bierId": "goesser",
    "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Billa",
-   "preis": 14.9,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "20 x 0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
    "titel": "Naturgold",
    "verpackung": "flasche05",
    "liter": 0.5,
@@ -618,6 +598,26 @@
    "von": "2026-12-17",
    "bis": "2026-12-24",
    "hinweis": "od. Naturradler div. Sorten 0,5 Literdiv. Sorten 0,5 Liter",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Billa",
+   "preis": 14.9,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "20 x 0,5 l",
    "regionen": null,
    "gebiete": [
     "amstetten",
