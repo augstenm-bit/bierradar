@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T07:02:19+00:00",
+ "stand": "2026-12-18T08:06:09+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
  "anzahl": 111,
@@ -648,26 +648,6 @@
    "bierId": "puntigamer",
    "marke": "Puntigamer",
    "titel": "Das Bierige Bier",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Billa",
-   "preis": 0.59,
-   "statt": 1.54,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "puntigamer",
-   "marke": "Puntigamer",
-   "titel": "Das Bierige Bier",
    "verpackung": "kiste20x05",
    "liter": 10.0,
    "haendler": "Billa",
@@ -684,6 +664,26 @@
     "Steiermark",
     "Kärnten"
    ],
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "puntigamer",
+   "marke": "Puntigamer",
+   "titel": "Das Bierige Bier",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Billa",
+   "preis": 0.59,
+   "statt": 1.54,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "0,5 l",
+   "regionen": null,
    "gebiete": [
     "amstetten",
     "steyr"
@@ -1116,16 +1116,16 @@
    "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
    "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
    "haendler": "Billa Plus",
-   "preis": 0.62,
-   "statt": 1.25,
+   "preis": 13.8,
+   "statt": null,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-17",
    "bis": "2026-12-24",
-   "hinweis": "0,33 Liter Einweg, Gültig in Oberösterreich, Salzburg und Tirol.",
+   "hinweis": "0,5 Liter, auch im 6er-Träger, 1 Kiste = 20 Flaschen, Gültig in Salzburg, Oberösterreich und Tirol.",
    "regionen": [
     "Oberösterreich",
     "Salzburg",
@@ -1139,16 +1139,16 @@
    "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
    "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
+   "verpackung": "flasche033",
+   "liter": 0.33,
    "haendler": "Billa Plus",
-   "preis": 13.8,
-   "statt": null,
+   "preis": 0.62,
+   "statt": 1.25,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-17",
    "bis": "2026-12-24",
-   "hinweis": "0,5 Liter, auch im 6er-Träger, 1 Kiste = 20 Flaschen, Gültig in Salzburg, Oberösterreich und Tirol.",
+   "hinweis": "0,33 Liter Einweg, Gültig in Oberösterreich, Salzburg und Tirol.",
    "regionen": [
     "Oberösterreich",
     "Salzburg",
@@ -1575,25 +1575,6 @@
    "bierId": "goesser",
    "marke": "Gösser",
    "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Maximarkt",
-   "preis": 0.64,
-   "statt": 1.29,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "Helles, Naturradler Zitrone, Naturradler Zitrone alkoholfrei, Naturradler extra frisch oder Naturgol...",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
    "verpackung": "kiste20x05",
    "liter": 10.0,
    "haendler": "Maximarkt",
@@ -1604,6 +1585,25 @@
    "von": "2026-12-17",
    "bis": "2026-12-24",
    "hinweis": "20 x 0,5 Liter MEHRWEG-Flasche, max. 4 Kisten",
+   "regionen": null,
+   "gebiete": [
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Maximarkt",
+   "preis": 0.64,
+   "statt": 1.29,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "Helles, Naturradler Zitrone, Naturradler Zitrone alkoholfrei, Naturradler extra frisch oder Naturgol...",
    "regionen": null,
    "gebiete": [
     "steyr"
