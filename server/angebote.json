@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-18T22:41:37+00:00",
+ "stand": "2026-12-19T10:02:18+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
- "anzahl": 111,
+ "anzahl": 107,
  "angebote": [
   {
    "bierId": "stiegl",
@@ -166,26 +166,6 @@
   {
    "bierId": "stiegl",
    "marke": "Stiegl",
-   "titel": "Bio Hausbier Ginder",
-   "verpackung": "sonstige",
-   "liter": 0.75,
-   "haendler": "Metro",
-   "preis": 4.49,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-10",
-   "bis": "2027-01-05",
-   "hinweis": "od. Gipfelstürmer 0,75-l-EW-Fl. Bei den abgebildeten Preisen handelt es sich um Nettopreise.",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "stiegl",
-   "marke": "Stiegl",
    "titel": "Weisse Naturtrüb",
    "verpackung": "flasche05",
    "liter": 0.5,
@@ -197,6 +177,26 @@
    "von": "2026-12-10",
    "bis": "2027-01-05",
    "hinweis": "Bio Paracelsus, Pils od. Weisse Sport Alkoholfrei 18-Fl-Kiste od. 6-Fl-Träger 0,5-l-MW-Fl. Bei den a...",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
+   "titel": "Bio Hausbier Ginder",
+   "verpackung": "sonstige",
+   "liter": 0.75,
+   "haendler": "Metro",
+   "preis": 4.49,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-10",
+   "bis": "2027-01-05",
+   "hinweis": "od. Gipfelstürmer 0,75-l-EW-Fl. Bei den abgebildeten Preisen handelt es sich um Nettopreise.",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -345,82 +345,6 @@
   },
   {
    "bierId": null,
-   "marke": "Birra Moretti",
-   "titel": "L'Autentica",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Transgourmet",
-   "preis": 0.89,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "hinweis": "HINWEIS: NUR FÜR GROSSHÄNDLER Flasche EW 1 Krt. = 4 Pkg., 6x0,33 l",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": null,
-   "marke": "Desperados",
-   "titel": "Tequila Bier",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Transgourmet",
-   "preis": 1.19,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "hinweis": "HINWEIS: NUR FÜR GROSSHÄNDLER versch. Sorten 1 Krt., 0,33 l",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "franziskaner",
-   "marke": "Franziskaner",
-   "titel": "Weissbier",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Transgourmet",
-   "preis": 0.99,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "hinweis": "HINWEIS: NUR FÜR GROSSHÄNDLER versch. Sorten 1 Kiste = 20 Fl., 0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": null,
-   "marke": "Tegernseer Brauhaus",
-   "titel": "Hell",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Transgourmet",
-   "preis": 0.89,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "hinweis": "HINWEIS: NUR FÜR GROSSHÄNDLER aus Deutschland 1 Kiste = 24 Fl., 0,33 l",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": null,
    "marke": "Schloss Eggenberg",
    "titel": "Märzen",
    "verpackung": "kiste20x05",
@@ -452,7 +376,7 @@
    "karte": null,
    "von": "2026-12-17",
    "bis": "2027-01-02",
-   "hinweis": "20 x 0,5 Liter Angebot in deinem Adeg Aktiv-Markt erhältlich.",
+   "hinweis": "20 x 0,5 Liter. Angebot in deinem Adeg Nahversorger-Markt erhältlich.",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -542,26 +466,6 @@
   {
    "bierId": "goesser",
    "marke": "Gösser",
-   "titel": "Bio Stoff",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Billa",
-   "preis": 0.67,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "0,33 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
    "titel": "Märzen",
    "verpackung": "flasche05",
    "liter": 0.5,
@@ -598,6 +502,26 @@
    "von": "2026-12-17",
    "bis": "2026-12-24",
    "hinweis": "od. Naturradler div. Sorten 0,5 Literdiv. Sorten 0,5 Liter",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Bio Stoff",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Billa",
+   "preis": 0.67,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "0,33 l",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -1807,26 +1731,6 @@
    "bierId": "goesser",
    "marke": "Gösser",
    "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Spar",
-   "preis": 14.9,
-   "statt": 29.8,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2027-01-02",
-   "hinweis": "0,5 Liter 20er-Kiste",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
    "verpackung": "flasche033",
    "liter": 0.33,
    "haendler": "Spar",
@@ -1837,6 +1741,26 @@
    "von": "2026-12-17",
    "bis": "2027-01-02",
    "hinweis": "Naturradler Zitrone, Naturradler Zitrone alkoholfrei oder Naturgold alkoholfrei, 0,33 Liter",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Spar",
+   "preis": 14.9,
+   "statt": 29.8,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2027-01-02",
+   "hinweis": "0,5 Liter 20er-Kiste",
    "regionen": null,
    "gebiete": [
     "amstetten",
