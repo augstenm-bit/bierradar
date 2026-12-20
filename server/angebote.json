@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-19T23:01:25+00:00",
+ "stand": "2026-12-20T10:06:07+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
- "anzahl": 107,
+ "anzahl": 101,
  "angebote": [
   {
    "bierId": "stiegl",
@@ -265,86 +265,6 @@
   },
   {
    "bierId": null,
-   "marke": "Baumgartner",
-   "titel": "Alkoholfrei",
-   "verpackung": "tragerl6x05",
-   "liter": 2.99,
-   "haendler": "Norma",
-   "preis": 4.79,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "hinweis": "je 6x0,5 l, exkl. Pfand",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": null,
-   "marke": "Guinness",
-   "titel": "Extra Stout",
-   "verpackung": "sonstige",
-   "liter": 1.32,
-   "haendler": "Norma",
-   "preis": 3.99,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "hinweis": "je 4x0,33 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "schwechater",
-   "marke": "Schwechater",
-   "titel": "Bier",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Norma",
-   "preis": 0.62,
-   "statt": 1.25,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-14",
-   "bis": "2026-12-20",
-   "hinweis": "je 0,5 l, exkl. Pfand",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": null,
-   "marke": "Wurmhöringer",
-   "titel": "Premium Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 9.99,
-   "haendler": "Norma",
-   "preis": 8.99,
-   "statt": 12.2,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-14",
-   "bis": "2026-12-20",
-   "hinweis": "je 20x0,5 l, exkl. Pfand",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": null,
    "marke": "Schloss Eggenberg",
    "titel": "Märzen",
    "verpackung": "kiste20x05",
@@ -487,46 +407,6 @@
    "bierId": "goesser",
    "marke": "Gösser",
    "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Billa",
-   "preis": 14.9,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "20 x 0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Billa",
-   "preis": 0.64,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "od. Naturradler div. Sorten 0,33 l Einweg",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
    "verpackung": "flasche05",
    "liter": 0.5,
    "haendler": "Billa",
@@ -569,19 +449,39 @@
    ]
   },
   {
-   "bierId": "puntigamer",
-   "marke": "Puntigamer",
-   "titel": "Das Bierige Bier",
-   "verpackung": "flasche05",
-   "liter": 0.5,
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
    "haendler": "Billa",
-   "preis": 0.59,
-   "statt": 1.54,
+   "preis": 14.9,
+   "statt": null,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-17",
    "bis": "2026-12-24",
-   "hinweis": "0,5 l",
+   "hinweis": "20 x 0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Billa",
+   "preis": 0.64,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "od. Naturradler div. Sorten 0,33 l Einweg",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -608,6 +508,26 @@
     "Steiermark",
     "Kärnten"
    ],
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "puntigamer",
+   "marke": "Puntigamer",
+   "titel": "Das Bierige Bier",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Billa",
+   "preis": 0.59,
+   "statt": 1.54,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "0,5 l",
+   "regionen": null,
    "gebiete": [
     "amstetten",
     "steyr"
@@ -810,26 +730,6 @@
   {
    "bierId": "goesser",
    "marke": "Gösser",
-   "titel": "Naturgold",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Billa Plus",
-   "preis": 0.74,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "od. Naturradler div. Sorten 0,5 Liter",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
    "titel": "Märzen",
    "verpackung": "flasche033",
    "liter": 0.33,
@@ -841,6 +741,26 @@
    "von": "2026-12-17",
    "bis": "2026-12-24",
    "hinweis": "Naturgold od. Naturradler div. Sorten 0,33 Liter Einweg",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Naturgold",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Billa Plus",
+   "preis": 0.74,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "od. Naturradler div. Sorten 0,5 Liter",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -1040,16 +960,16 @@
    "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
    "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
    "haendler": "Billa Plus",
-   "preis": 0.62,
-   "statt": 1.25,
+   "preis": 13.8,
+   "statt": null,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-17",
    "bis": "2026-12-24",
-   "hinweis": "0,33 Liter Einweg, Gültig in Oberösterreich, Salzburg und Tirol.",
+   "hinweis": "0,5 Liter, auch im 6er-Träger, 1 Kiste = 20 Flaschen, Gültig in Salzburg, Oberösterreich und Tirol.",
    "regionen": [
     "Oberösterreich",
     "Salzburg",
@@ -1063,16 +983,16 @@
    "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
    "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
+   "verpackung": "flasche033",
+   "liter": 0.33,
    "haendler": "Billa Plus",
-   "preis": 13.8,
-   "statt": null,
+   "preis": 0.62,
+   "statt": 1.25,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-17",
    "bis": "2026-12-24",
-   "hinweis": "0,5 Liter, auch im 6er-Träger, 1 Kiste = 20 Flaschen, Gültig in Salzburg, Oberösterreich und Tirol.",
+   "hinweis": "0,33 Liter Einweg, Gültig in Oberösterreich, Salzburg und Tirol.",
    "regionen": [
     "Oberösterreich",
     "Salzburg",
@@ -1379,66 +1299,6 @@
    ]
   },
   {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Lidl",
-   "preis": 0.64,
-   "statt": 1.29,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-19",
-   "hinweis": "Naturradler Zitrone od. Naturgold alkoholfrei 0,33 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Bock",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Lidl",
-   "preis": 0.79,
-   "statt": 0.99,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-19",
-   "hinweis": "0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "stiegl",
-   "marke": "Stiegl",
-   "titel": "Goldbräu",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Lidl",
-   "preis": 0.79,
-   "statt": 1.59,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-19",
-   "hinweis": "oder Hell 0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
    "bierId": null,
    "marke": "Baumgartner",
    "titel": "Märzen",
@@ -1644,26 +1504,6 @@
    "hinweis": "20 x 0,5 Liter MEHRWEG-Flasche, max. 4 Kisten",
    "regionen": null,
    "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Penny",
-   "preis": 13.8,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-19",
-   "hinweis": "pro Kiste 20 x 0,5 l Preis exkl. Pfand",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
     "steyr"
    ]
   },
@@ -1962,46 +1802,6 @@
    ]
   },
   {
-   "bierId": "puntigamer",
-   "marke": "Puntigamer",
-   "titel": "Märzen",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Hofer",
-   "preis": 0.77,
-   "statt": 1.54,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-18",
-   "bis": "2026-12-19",
-   "hinweis": "zzgl. Pfand € 0,25 5,1% Vol. 0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "stiegl",
-   "marke": "Stiegl",
-   "titel": "Goldbräu",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Hofer",
-   "preis": 13.8,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-18",
-   "bis": "2026-12-19",
-   "hinweis": "zzgl. Pfand € 0,20 5,0% Vol. 20 x 0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
    "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
    "titel": "Märzen",
@@ -2015,26 +1815,6 @@
    "von": "2026-12-18",
    "bis": "2026-12-24",
    "hinweis": "zzgl. Pfand € 0,20 5,0% Vol. 20 x 0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "zipfer_maerzen",
-   "marke": "Zipfer",
-   "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Penny",
-   "preis": 0.62,
-   "statt": 1.25,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-18",
-   "bis": "2026-12-19",
-   "hinweis": "0,33 l",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -2193,6 +1973,105 @@
    "von": "2026-12-21",
    "bis": "2026-12-27",
    "hinweis": "je 6x0,5 l, exkl. Pfand",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "heineken",
+   "marke": "Heineken",
+   "titel": "Premium Lager",
+   "verpackung": "sonstige",
+   "liter": 3.96,
+   "haendler": "Lidl",
+   "preis": 9.99,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-23",
+   "bis": "2026-12-24",
+   "hinweis": "12 x 0,33 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "kaiser",
+   "marke": "Kaiser",
+   "titel": "Fasstyp Märzenbier",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Lidl",
+   "preis": 13.8,
+   "statt": 24.4,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-23",
+   "bis": "2026-12-24",
+   "hinweis": "20 x 0,5 l, Max. Abgabemenge: 4 Kisten Preis exkl. Pfand",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "puntigamer",
+   "marke": "Puntigamer",
+   "titel": "Märzenbier",
+   "verpackung": "sonstige",
+   "liter": 5.99,
+   "haendler": "Lidl",
+   "preis": 8.99,
+   "statt": null,
+   "kartenPreis": 7.99,
+   "karte": "lidlPlus",
+   "von": "2026-12-23",
+   "bis": "2026-12-24",
+   "hinweis": "HINWEIS: MIT LIDL PLUS APP 7.99 € Je 12 x 0,5 l.",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "puntigamer",
+   "marke": "Puntigamer",
+   "titel": "Märzenbier",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Lidl",
+   "preis": 14.0,
+   "statt": null,
+   "kartenPreis": 13.4,
+   "karte": "lidlPlus",
+   "von": "2026-12-28",
+   "bis": "2026-12-29",
+   "hinweis": "HINWEIS: MIT LIDL PLUS APP 13.40 € Je 20 x 0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "zipfer_maerzen",
+   "marke": "Zipfer",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Lidl",
+   "preis": 14.0,
+   "statt": 25.8,
+   "kartenPreis": 13.4,
+   "karte": "lidlPlus",
+   "von": "2026-12-28",
+   "bis": "2026-12-29",
+   "hinweis": "HINWEIS: MIT LIDL PLUS APP 13.40 € 20 x 0,5 l",
    "regionen": null,
    "gebiete": [
     "amstetten",
