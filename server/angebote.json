@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T23:28:10+00:00",
+ "stand": "2026-12-21T11:46:06+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
  "anzahl": 131,
@@ -166,26 +166,6 @@
   {
    "bierId": "stiegl",
    "marke": "Stiegl",
-   "titel": "Goldbräu",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Metro",
-   "preis": 0.79,
-   "statt": 1.39,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-10",
-   "bis": "2027-01-05",
-   "hinweis": "Hell od. Radler Grapefruit 24-Ds-Tray od. 6-Ds-Träger 0,5-l-Ds. Bei den abgebildeten Preisen handelt...",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "stiegl",
-   "marke": "Stiegl",
    "titel": "Bio Hausbier Ginder",
    "verpackung": "sonstige",
    "liter": 0.75,
@@ -217,6 +197,26 @@
    "von": "2026-12-10",
    "bis": "2027-01-05",
    "hinweis": "Bio Paracelsus, Pils od. Weisse Sport Alkoholfrei 18-Fl-Kiste od. 6-Fl-Träger 0,5-l-MW-Fl. Bei den a...",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
+   "titel": "Goldbräu",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Metro",
+   "preis": 0.79,
+   "statt": 1.39,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-10",
+   "bis": "2027-01-05",
+   "hinweis": "Hell od. Radler Grapefruit 24-Ds-Tray od. 6-Ds-Träger 0,5-l-Ds. Bei den abgebildeten Preisen handelt...",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -386,46 +386,6 @@
   {
    "bierId": "goesser",
    "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Billa",
-   "preis": 14.9,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "20 x 0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Billa",
-   "preis": 0.64,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "od. Naturradler div. Sorten 0,33 l Einweg",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
    "titel": "Bio Stoff",
    "verpackung": "flasche033",
    "liter": 0.33,
@@ -471,6 +431,26 @@
   {
    "bierId": "goesser",
    "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Billa",
+   "preis": 14.9,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "20 x 0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
    "titel": "Naturgold",
    "verpackung": "flasche05",
    "liter": 0.5,
@@ -482,6 +462,26 @@
    "von": "2026-12-17",
    "bis": "2026-12-24",
    "hinweis": "od. Naturradler div. Sorten 0,5 Literdiv. Sorten 0,5 Liter",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Billa",
+   "preis": 0.64,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "od. Naturradler div. Sorten 0,33 l Einweg",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -546,7 +546,7 @@
    "karte": null,
    "von": "2026-12-17",
    "bis": "2026-12-24",
-   "hinweis": "od. alkoholfrei 0,5 l",
+   "hinweis": "0,5 l",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -751,6 +751,26 @@
    "bierId": "goesser",
    "marke": "Gösser",
    "titel": "Märzen",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Billa Plus",
+   "preis": 0.64,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "Naturgold od. Naturradler div. Sorten 0,33 Liter Einweg",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
    "verpackung": "dose05",
    "liter": 0.5,
    "haendler": "Billa Plus",
@@ -781,26 +801,6 @@
    "von": "2026-12-17",
    "bis": "2026-12-24",
    "hinweis": "0,5 Liter, auch im 6er-Träger, 1 Kiste = 20 Flaschen",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Billa Plus",
-   "preis": 0.64,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "Naturgold od. Naturradler div. Sorten 0,33 Liter Einweg",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -960,16 +960,16 @@
    "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
    "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
    "haendler": "Billa Plus",
-   "preis": 0.62,
-   "statt": 1.25,
+   "preis": 13.8,
+   "statt": null,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-17",
    "bis": "2026-12-24",
-   "hinweis": "0,33 Liter Einweg, Gültig in Oberösterreich, Salzburg und Tirol.",
+   "hinweis": "0,5 Liter, auch im 6er-Träger, 1 Kiste = 20 Flaschen, Gültig in Salzburg, Oberösterreich und Tirol.",
    "regionen": [
     "Oberösterreich",
     "Salzburg",
@@ -983,16 +983,16 @@
    "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
    "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
+   "verpackung": "flasche033",
+   "liter": 0.33,
    "haendler": "Billa Plus",
-   "preis": 13.8,
-   "statt": null,
+   "preis": 0.62,
+   "statt": 1.25,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-17",
    "bis": "2026-12-24",
-   "hinweis": "0,5 Liter, auch im 6er-Träger, 1 Kiste = 20 Flaschen, Gültig in Salzburg, Oberösterreich und Tirol.",
+   "hinweis": "0,33 Liter Einweg, Gültig in Oberösterreich, Salzburg und Tirol.",
    "regionen": [
     "Oberösterreich",
     "Salzburg",
@@ -2023,26 +2023,6 @@
    "bierId": "goesser",
    "marke": "Gösser",
    "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Interspar",
-   "preis": 14.9,
-   "statt": 29.8,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-22",
-   "bis": "2027-01-02",
-   "hinweis": "20 x 0,5-Liter-Mehrweg-Flasche",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
    "verpackung": "flasche033",
    "liter": 0.33,
    "haendler": "Interspar",
@@ -2053,6 +2033,26 @@
    "von": "2026-12-22",
    "bis": "2027-01-02",
    "hinweis": "Naturradler Zitrone, Naturradler Zitrone alkoholfrei oder Naturgold alkoholfrei 0,33-Liter-Einweg-Fl...",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Interspar",
+   "preis": 14.9,
+   "statt": 29.8,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-22",
+   "bis": "2027-01-02",
+   "hinweis": "20 x 0,5-Liter-Mehrweg-Flasche",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -2199,25 +2199,6 @@
    "bierId": "goesser",
    "marke": "Gösser",
    "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Maximarkt",
-   "preis": 14.9,
-   "statt": 29.8,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-22",
-   "bis": "2027-01-02",
-   "hinweis": "0,5 Liter Mehrweg-Flasche 20er-Kiste",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
    "verpackung": "flasche033",
    "liter": 0.33,
    "haendler": "Maximarkt",
@@ -2228,6 +2209,25 @@
    "von": "2026-12-22",
    "bis": "2027-01-02",
    "hinweis": "Helles, Naturradler Zitone, Zitrone 0,0 % oder extra frisch oder Naturgold alkoholfrei, 0,33 Liter",
+   "regionen": null,
+   "gebiete": [
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Maximarkt",
+   "preis": 14.9,
+   "statt": 29.8,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-22",
+   "bis": "2027-01-02",
+   "hinweis": "0,5 Liter Mehrweg-Flasche 20er-Kiste",
    "regionen": null,
    "gebiete": [
     "steyr"
@@ -2294,6 +2294,25 @@
    "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
    "titel": "Märzen",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Maximarkt",
+   "preis": 0.62,
+   "statt": 1.25,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-22",
+   "bis": "2027-01-02",
+   "hinweis": "0,33 Liter Einweg-Flasche",
+   "regionen": null,
+   "gebiete": [
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "zipfer_maerzen",
+   "marke": "Zipfer",
+   "titel": "Märzen",
    "verpackung": "kiste20x05",
    "liter": 10.0,
    "haendler": "Maximarkt",
@@ -2323,25 +2342,6 @@
    "von": "2026-12-22",
    "bis": "2027-01-02",
    "hinweis": "0,5 Liter Mehrweg-Flasche 20er-Kiste",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "zipfer_maerzen",
-   "marke": "Zipfer",
-   "titel": "Märzen",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Maximarkt",
-   "preis": 0.62,
-   "statt": 1.25,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-22",
-   "bis": "2027-01-02",
-   "hinweis": "0,33 Liter Einweg-Flasche",
    "regionen": null,
    "gebiete": [
     "steyr"
