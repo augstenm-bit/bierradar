@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-22T19:16:06+00:00",
+ "stand": "2026-12-23T00:27:27+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
- "anzahl": 141,
+ "anzahl": 140,
  "angebote": [
   {
    "bierId": "stiegl",
@@ -166,6 +166,26 @@
   {
    "bierId": "stiegl",
    "marke": "Stiegl",
+   "titel": "Goldbräu",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Metro",
+   "preis": 0.79,
+   "statt": 1.39,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-10",
+   "bis": "2027-01-05",
+   "hinweis": "Hell od. Radler Grapefruit 24-Ds-Tray od. 6-Ds-Träger 0,5-l-Ds. Bei den abgebildeten Preisen handelt...",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
    "titel": "Bio Hausbier Ginder",
    "verpackung": "sonstige",
    "liter": 0.75,
@@ -197,26 +217,6 @@
    "von": "2026-12-10",
    "bis": "2027-01-05",
    "hinweis": "Bio Paracelsus, Pils od. Weisse Sport Alkoholfrei 18-Fl-Kiste od. 6-Fl-Träger 0,5-l-MW-Fl. Bei den a...",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "stiegl",
-   "marke": "Stiegl",
-   "titel": "Goldbräu",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Metro",
-   "preis": 0.79,
-   "statt": 1.39,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-10",
-   "bis": "2027-01-05",
-   "hinweis": "Hell od. Radler Grapefruit 24-Ds-Tray od. 6-Ds-Träger 0,5-l-Ds. Bei den abgebildeten Preisen handelt...",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -492,26 +492,6 @@
    "bierId": "puntigamer",
    "marke": "Puntigamer",
    "titel": "Das Bierige Bier",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Billa",
-   "preis": 0.59,
-   "statt": 1.54,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-17",
-   "bis": "2026-12-24",
-   "hinweis": "0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "puntigamer",
-   "marke": "Puntigamer",
-   "titel": "Das Bierige Bier",
    "verpackung": "kiste20x05",
    "liter": 10.0,
    "haendler": "Billa",
@@ -528,6 +508,26 @@
     "Steiermark",
     "Kärnten"
    ],
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "puntigamer",
+   "marke": "Puntigamer",
+   "titel": "Das Bierige Bier",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Billa",
+   "preis": 0.59,
+   "statt": 1.54,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-17",
+   "bis": "2026-12-24",
+   "hinweis": "0,5 l",
+   "regionen": null,
    "gebiete": [
     "amstetten",
     "steyr"
@@ -1470,14 +1470,14 @@
    ]
   },
   {
-   "bierId": "zipfer_urtyp",
+   "bierId": "zipfer_maerzen",
    "marke": "Zipfer",
-   "titel": "Urtyp",
+   "titel": "Märzen",
    "verpackung": "kiste20x05",
    "liter": 10.0,
    "haendler": "Maximarkt",
-   "preis": 14.3,
-   "statt": 28.6,
+   "preis": 13.8,
+   "statt": 28.0,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-17",
@@ -1489,14 +1489,14 @@
    ]
   },
   {
-   "bierId": "zipfer_maerzen",
+   "bierId": "zipfer_urtyp",
    "marke": "Zipfer",
-   "titel": "Märzen",
+   "titel": "Urtyp",
    "verpackung": "kiste20x05",
    "liter": 10.0,
    "haendler": "Maximarkt",
-   "preis": 13.8,
-   "statt": 28.0,
+   "preis": 14.3,
+   "statt": 28.6,
    "kartenPreis": null,
    "karte": null,
    "von": "2026-12-17",
@@ -1933,26 +1933,6 @@
    "von": "2026-12-21",
    "bis": "2026-12-24",
    "hinweis": "zzgl. Pfand € 0,25 5% Vol. 0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Lidl",
-   "preis": 14.4,
-   "statt": null,
-   "kartenPreis": 13.6,
-   "karte": "lidlPlus",
-   "von": "2026-12-21",
-   "bis": "2026-12-22",
-   "hinweis": "HINWEIS: MIT LIDL PLUS APP 13.60 € 20 x 0,5 l",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -2710,26 +2690,6 @@
    "bierId": "stiegl",
    "marke": "Stiegl",
    "titel": "Goldbräu",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Hofer",
-   "preis": 0.64,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-28",
-   "bis": "2027-01-02",
-   "hinweis": "5,0 % Vol. 0,33 l Pfandfrei",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "stiegl",
-   "marke": "Stiegl",
-   "titel": "Goldbräu",
    "verpackung": "kiste20x05",
    "liter": 10.0,
    "haendler": "Hofer",
@@ -2740,6 +2700,26 @@
    "von": "2026-12-28",
    "bis": "2027-01-02",
    "hinweis": "5,0 % Vol. 20 x 0,5 l. Zzgl. Pfand € 0,20",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
+   "titel": "Goldbräu",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Hofer",
+   "preis": 0.64,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-28",
+   "bis": "2027-01-02",
+   "hinweis": "5,0 % Vol. 0,33 l Pfandfrei",
    "regionen": null,
    "gebiete": [
     "amstetten",
