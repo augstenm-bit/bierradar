@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T11:32:26+00:00",
+ "stand": "2026-12-25T18:44:11+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
  "anzahl": 117,
@@ -864,7 +864,7 @@
    "karte": null,
    "von": "2026-12-21",
    "bis": "2027-01-02",
-   "hinweis": "20 x 0,5 Liter Angebot in deinem Adeg Nahversorger-Markt erhältlich.",
+   "hinweis": "20 x 0,5 Liter Angebot in deinem Adeg Aktiv-Markt erhältlich.",
    "regionen": null,
    "gebiete": [
     "amstetten",
@@ -1522,26 +1522,6 @@
    "bierId": "stiegl",
    "marke": "Stiegl",
    "titel": "Goldbräu",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Billa",
-   "preis": 0.86,
-   "statt": 1.29,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-28",
-   "bis": "2027-01-02",
-   "hinweis": "od. Hell 0,33 Liter Einweg",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "stiegl",
-   "marke": "Stiegl",
-   "titel": "Goldbräu",
    "verpackung": "flasche05",
    "liter": 0.5,
    "haendler": "Billa",
@@ -1552,6 +1532,26 @@
    "von": "2026-12-28",
    "bis": "2027-01-02",
    "hinweis": "ausgewählte Sorten 0,5 Liter",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
+   "titel": "Goldbräu",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Billa",
+   "preis": 0.86,
+   "statt": 1.29,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-28",
+   "bis": "2027-01-02",
+   "hinweis": "od. Hell 0,33 Liter Einweg",
    "regionen": null,
    "gebiete": [
     "amstetten",
