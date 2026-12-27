@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-27T00:40:33+00:00",
+ "stand": "2026-12-27T11:08:55+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
- "anzahl": 124,
+ "anzahl": 121,
  "angebote": [
   {
    "bierId": "stiegl",
@@ -892,66 +892,6 @@
    ]
   },
   {
-   "bierId": null,
-   "marke": "Hopfenseer",
-   "titel": "Hell",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Norma",
-   "preis": 10.8,
-   "statt": 13.8,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-21",
-   "bis": "2026-12-27",
-   "hinweis": "je 20x0,5 l, zzgl. 3,10 Pfand, Einzelflasche: –,54, exkl. Pfand",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "ottakringer",
-   "marke": "Ottakringer",
-   "titel": "Helles",
-   "verpackung": "flasche05",
-   "liter": 0.5,
-   "haendler": "Norma",
-   "preis": 0.59,
-   "statt": 1.15,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-21",
-   "bis": "2026-12-27",
-   "hinweis": "je 0,5 l, exkl. Pfand",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": null,
-   "marke": "Rieder",
-   "titel": "Märzen",
-   "verpackung": "tragerl6x05",
-   "liter": 3.0,
-   "haendler": "Norma",
-   "preis": 4.5,
-   "statt": null,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-21",
-   "bis": "2026-12-27",
-   "hinweis": "je 6x0,5 l, exkl. Pfand",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
    "bierId": "goesser",
    "marke": "Gösser",
    "titel": "Märzen",
@@ -1223,25 +1163,6 @@
    ]
   },
   {
-   "bierId": "zipfer_maerzen",
-   "marke": "Zipfer",
-   "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Maximarkt",
-   "preis": 13.8,
-   "statt": 28.0,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-22",
-   "bis": "2027-01-02",
-   "hinweis": "0,5 Liter Mehrweg-Flasche 20er-Kiste",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
    "bierId": "zipfer_urtyp",
    "marke": "Zipfer",
    "titel": "Urtyp",
@@ -1274,6 +1195,25 @@
    "von": "2026-12-22",
    "bis": "2027-01-02",
    "hinweis": "0,33 Liter Einweg-Flasche",
+   "regionen": null,
+   "gebiete": [
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "zipfer_maerzen",
+   "marke": "Zipfer",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Maximarkt",
+   "preis": 13.8,
+   "statt": 28.0,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-22",
+   "bis": "2027-01-02",
+   "hinweis": "0,5 Liter Mehrweg-Flasche 20er-Kiste",
    "regionen": null,
    "gebiete": [
     "steyr"
@@ -1522,26 +1462,6 @@
    "bierId": "stiegl",
    "marke": "Stiegl",
    "titel": "Goldbräu",
-   "verpackung": "flasche033",
-   "liter": 0.33,
-   "haendler": "Billa",
-   "preis": 0.86,
-   "statt": 1.29,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-28",
-   "bis": "2027-01-02",
-   "hinweis": "od. Hell 0,33 Liter Einweg",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "stiegl",
-   "marke": "Stiegl",
-   "titel": "Goldbräu",
    "verpackung": "flasche05",
    "liter": 0.5,
    "haendler": "Billa",
@@ -1552,6 +1472,26 @@
    "von": "2026-12-28",
    "bis": "2027-01-02",
    "hinweis": "ausgewählte Sorten 0,5 Liter",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
+   "titel": "Goldbräu",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Billa",
+   "preis": 0.86,
+   "statt": 1.29,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-28",
+   "bis": "2027-01-02",
+   "hinweis": "od. Hell 0,33 Liter Einweg",
    "regionen": null,
    "gebiete": [
     "amstetten",
