@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-27T22:10:59+00:00",
+ "stand": "2026-12-28T02:10:03+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
- "anzahl": 128,
+ "anzahl": 134,
  "angebote": [
   {
    "bierId": "stiegl",
@@ -2547,6 +2547,126 @@
    "von": "2026-12-30",
    "bis": "2026-12-31",
    "hinweis": "HINWEIS: MIT LIDL PLUS APP Je 0,33 l.",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "egger",
+   "marke": "Egger",
+   "titel": "Märzen",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Penny",
+   "preis": 0.49,
+   "statt": 1.15,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-31",
+   "bis": "2027-01-05",
+   "hinweis": "0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "gambrinus",
+   "marke": "Gambrinus",
+   "titel": "Bier",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Penny",
+   "preis": 0.44,
+   "statt": 0.55,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-31",
+   "bis": "2027-01-05",
+   "hinweis": "div. Sorten 0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "heineken",
+   "marke": "Heineken",
+   "titel": "Bier",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Penny",
+   "preis": 0.89,
+   "statt": 1.67,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-31",
+   "bis": "2027-01-05",
+   "hinweis": "0,33 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "puntigamer",
+   "marke": "Puntigamer",
+   "titel": "Bier",
+   "verpackung": "flasche05",
+   "liter": 0.5,
+   "haendler": "Penny",
+   "preis": 0.77,
+   "statt": 1.55,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-31",
+   "bis": "2027-01-02",
+   "hinweis": "0,5 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "stiegl",
+   "marke": "Stiegl",
+   "titel": "Goldbräu",
+   "verpackung": "flasche033",
+   "liter": 0.33,
+   "haendler": "Penny",
+   "preis": 0.69,
+   "statt": 1.29,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-31",
+   "bis": "2027-01-05",
+   "hinweis": "0,33 l",
+   "regionen": null,
+   "gebiete": [
+    "amstetten",
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "zwettler",
+   "marke": "Zwettler",
+   "titel": "Stiftsbräu",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Penny",
+   "preis": 9.8,
+   "statt": null,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-31",
+   "bis": "2027-01-05",
+   "hinweis": "20 x 0,5 l Preis exkl. Pfand",
    "regionen": null,
    "gebiete": [
     "amstetten",
