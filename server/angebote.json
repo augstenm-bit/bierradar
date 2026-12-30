@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-29T20:49:10+00:00",
+ "stand": "2026-12-30T01:55:14+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
- "anzahl": 140,
+ "anzahl": 138,
  "angebote": [
   {
    "bierId": "stiegl",
@@ -2240,45 +2240,6 @@
    "regionen": null,
    "gebiete": [
     "amstetten"
-   ]
-  },
-  {
-   "bierId": "puntigamer",
-   "marke": "Puntigamer",
-   "titel": "Märzenbier",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Lidl",
-   "preis": 14.0,
-   "statt": null,
-   "kartenPreis": 13.4,
-   "karte": "lidlPlus",
-   "von": "2026-12-28",
-   "bis": "2026-12-29",
-   "hinweis": "HINWEIS: MIT LIDL PLUS APP 13.40 € Je 20 x 0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "zipfer_maerzen",
-   "marke": "Zipfer",
-   "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Lidl",
-   "preis": 14.0,
-   "statt": 25.8,
-   "kartenPreis": 13.4,
-   "karte": "lidlPlus",
-   "von": "2026-12-28",
-   "bis": "2026-12-29",
-   "hinweis": "HINWEIS: MIT LIDL PLUS APP 13.40 € 20 x 0,5 l",
-   "regionen": null,
-   "gebiete": [
-    "amstetten",
-    "steyr"
    ]
   },
   {
