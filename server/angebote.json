@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T12:42:35+00:00",
+ "stand": "2027-01-01T20:53:13+00:00",
  "gebiet": "Bezirk Amstetten",
  "quelle": "marktguru.at (öffentliche Suchseiten)",
  "anzahl": 127,
@@ -1033,25 +1033,6 @@
    "bierId": "goesser",
    "marke": "Gösser",
    "titel": "Märzen",
-   "verpackung": "kiste20x05",
-   "liter": 10.0,
-   "haendler": "Maximarkt",
-   "preis": 14.9,
-   "statt": 29.8,
-   "kartenPreis": null,
-   "karte": null,
-   "von": "2026-12-22",
-   "bis": "2027-01-02",
-   "hinweis": "0,5 Liter Mehrweg-Flasche 20er-Kiste",
-   "regionen": null,
-   "gebiete": [
-    "steyr"
-   ]
-  },
-  {
-   "bierId": "goesser",
-   "marke": "Gösser",
-   "titel": "Märzen",
    "verpackung": "flasche033",
    "liter": 0.33,
    "haendler": "Maximarkt",
@@ -1062,6 +1043,25 @@
    "von": "2026-12-22",
    "bis": "2027-01-02",
    "hinweis": "Helles, Naturradler Zitone, Zitrone 0,0 % oder extra frisch oder Naturgold alkoholfrei, 0,33 Liter",
+   "regionen": null,
+   "gebiete": [
+    "steyr"
+   ]
+  },
+  {
+   "bierId": "goesser",
+   "marke": "Gösser",
+   "titel": "Märzen",
+   "verpackung": "kiste20x05",
+   "liter": 10.0,
+   "haendler": "Maximarkt",
+   "preis": 14.9,
+   "statt": 29.8,
+   "kartenPreis": null,
+   "karte": null,
+   "von": "2026-12-22",
+   "bis": "2027-01-02",
+   "hinweis": "0,5 Liter Mehrweg-Flasche 20er-Kiste",
    "regionen": null,
    "gebiete": [
     "steyr"
